@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-midnight: #060a26;
+  --color-midnight-deep: #070a24;
+  --color-midnight-surface: #0e1438;
+  --color-midnight-card: #121842;
+
+  --color-cream: #efeae2;
+  --color-paper: #f7f4ef;
+  --color-ink: #141311;
+  --color-ink-muted: #4d4841;
+
+  --color-gold: #c9a35c;
+  --color-gold-bright: #e8c987;
+  --color-gold-deep: #8c6b2f;
+  --color-violet: #9a8cff;
+}
+
+:root {
+  --surface-midnight: #060a26;
+  --surface-midnight-elevated: #0e1438;
+  --surface-cream: #efeae2;
+  --surface-paper: #f7f4ef;
+  --text-ink: #141311;
+  --text-ink-muted: #4d4841;
+  --text-ivory: #f7f4ef;
+  --text-ivory-muted: #c8c4bc;
+  --accent-gold: #c9a35c;
+  --accent-gold-bright: #e8c987;
+  --accent-violet: #9a8cff;
+  --hairline-dark: rgba(232, 201, 135, 0.22);
+  --hairline-light: rgba(20, 19, 17, 0.14);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--surface-midnight);
+  color: var(--text-ivory);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--surface-midnight);
+  color: var(--text-ivory);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+@layer components {
+  /* Editorial typography defaults */
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Section surface themes (light/dark alternation) */
+  .section-midnight {
+    background-color: var(--surface-midnight);
+    color: var(--text-ivory);
+  }
+
+  .section-cream {
+    background-color: var(--surface-cream);
+    color: var(--text-ink);
+  }
+
+  .section-paper {
+    background-color: var(--surface-paper);
+    color: var(--text-ink);
+  }
+
+  /* Hairline borders */
+  .hairline-dark {
+    border-color: var(--hairline-dark);
+  }
+
+  .hairline-light {
+    border-color: var(--hairline-light);
+  }
+
+  /* Pill buttons */
+  .btn-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    padding: 0.7rem 1.35rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    line-height: 1;
+    transition:
+      transform 220ms var(--ease-out-quart),
+      background-color 220ms var(--ease-out-quart),
+      border-color 220ms var(--ease-out-quart),
+      color 220ms var(--ease-out-quart),
+      box-shadow 220ms var(--ease-out-quart);
+  }
+
+  .btn-pill:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn-pill:active {
+    transform: translateY(0) scale(0.98);
+  }
+
+  .btn-pill-gold {
+    background-color: var(--accent-gold-bright);
+    color: #070a24;
+    border: 1px solid var(--accent-gold-bright);
+  }
+
+  .btn-pill-gold:hover {
+    background-color: #f3da9f;
+    border-color: #f3da9f;
+    box-shadow: 0 10px 28px rgba(232, 201, 135, 0.22);
+  }
+
+  .btn-pill-outline-dark {
+    background-color: transparent;
+    color: var(--text-ivory);
+    border: 1px solid rgba(232, 201, 135, 0.35);
+  }
+
+  .btn-pill-outline-dark:hover {
+    border-color: var(--accent-gold-bright);
+    background-color: rgba(232, 201, 135, 0.08);
+  }
+
+  .btn-pill-ink {
+    background-color: var(--text-ink);
+    color: var(--surface-paper);
+    border: 1px solid var(--text-ink);
+  }
+
+  .btn-pill-ink:hover {
+    background-color: #292622;
+    border-color: #292622;
+  }
+
+  /* Editorial card hover lift with gold hairline border */
+  .card-editorial {
+    border: 1px solid var(--hairline-light);
+    transition:
+      transform 260ms var(--ease-out-expo),
+      border-color 260ms var(--ease-out-expo),
+      box-shadow 260ms var(--ease-out-expo);
+  }
+
+  .card-editorial:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-gold);
+    box-shadow: 0 16px 36px rgba(20, 19, 17, 0.08);
+  }
+
+  .card-editorial-dark {
+    border: 1px solid var(--hairline-dark);
+    background-color: rgba(14, 20, 56, 0.72);
+    transition:
+      transform 260ms var(--ease-out-expo),
+      border-color 260ms var(--ease-out-expo),
+      box-shadow 260ms var(--ease-out-expo);
+  }
+
+  .card-editorial-dark:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-gold-bright);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34);
+  }
+
+  /* Underline-grow navigation links */
+  .nav-link-grow {
+    position: relative;
+    display: inline-block;
+    padding-block: 0.25rem;
+  }
+
+  .nav-link-grow::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: currentColor;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 260ms var(--ease-out-expo);
+  }
+
+  .nav-link-grow:hover::after,
+  .nav-link-grow:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  /* Skip link for keyboard accessibility */
+  .skip-link {
+    position: fixed;
+    top: -100%;
+    left: 1rem;
+    z-index: 100;
+    padding: 0.65rem 1.15rem;
+    border-radius: 9999px;
+    background-color: var(--accent-gold-bright);
+    color: #070a24;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: top 150ms ease;
+  }
+
+  .skip-link:focus {
+    top: 1rem;
+  }
+}
+
+/* Accessible focus-visible rings across light & dark surfaces */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent-gold-bright);
+  outline-offset: 3px;
+}
+
+.section-cream :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible,
+.section-paper :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline-color: #6b4e16;
+}
+
+/* Respect reduced motion across CSS transitions, scroll, and animations */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .btn-pill:hover,
+  .card-editorial:hover,
+  .card-editorial-dark:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "metadata": {
+    "title": "Nakshatra AI Research Synthesis, Market Benchmarks, Demo Presets & Governance",
+    "date": "2026-12-31",
+    "attribution": "Astro Research Team X MVJC (MVJCP)",
+    "epistemicNote": "All market statistics come from named press reports or company disclosures. Astrology has no scientifically proven predictive validity (Carlson 1985; Narlikar et al. 2008); revenue scenarios are explicitly untested models, not forecasts."
+  },
+  "marketStats": [
+    {
+      "id": "india-downloads-2026",
+      "label": "India Astrology App Downloads (Jan–Nov 2026)",
+      "value": "19 crore+ (+107% YoY)",
+      "detail": "190M+ downloads across India in 11 months (~5.7 lakh/day average), outpacing dating apps (17.1 crore) in the same window.",
+      "source": "Sensor Tower via TechCrunch (20 Dec 2026)",
+      "isCompanyReported": false,
+      "caveat": "A download is not an active user: monthly active users of AstroTalk, AstroSage, Astroyogi and InstaAstro grew only 10% YoY, and ~80% of recent Android downloads for Astro99 and Reva were paid."
+    },
+    {
+      "id": "india-market-size",
+      "label": "India Astrology Market Size & 2032 Forecast",
+      "value": "~₹3,700 cr → ₹22,000 cr (2032E)",
+      "detail": "Estimated at ~₹3,700 crore in 2026, projected by MarkNtel Advisors to reach ₹22,000 crore by 2032 (~₹95/$ conversion).",
+      "source": "MarkNtel Advisors via 'It's 1 am. Who do you ask?' (28 Dec 2026)",
+      "isCompanyReported": false,
+      "caveat": "2032 figure is a single market-research firm's forecast, not a guarantee."
+    },
+    {
+      "id": "astrotalk-fy26",
+      "label": "AstroTalk Scale, Profit & Promo Spend (FY26)",
+      "value": "₹1,823 cr rev / ₹222 cr profit",
+      "detail": "FY26 revenue ₹1,823 crore (up from ₹1,176 cr FY25), profit ₹222 crore, promo spend ₹823 crore (45% of revenue), overseas revenue ₹621 crore (2.6x), >82% monthly revenue from repeat users.",
+      "source": "Entrackr, Inc42, Open Magazine & Indian Startup News",
+      "isCompanyReported": true,
+      "caveat": "Repeat-revenue share and daily user counts (~4.5 lakh/day, 25 lakh/month) are company-reported."
+    },
+    {
+      "id": "astrosage-ai-volume",
+      "label": "AstroSage AI & Rahasya Veda Demand",
+      "value": "2 crore+ questions / month",
+      "detail": "AstroSage AI handles ~6.6 lakh questions/day; Rahasya Veda (launched Jan 2026) generated ₹60 crore+ in 11 months and ~14 crore questions. Ages 14–29 asked 43% of questions (Marriage 27%, Career 25%, Relationships 24%).",
+      "source": "Outlook India & Eurasia Review",
+      "isCompanyReported": true,
+      "caveat": "Platform-reported counts; not independently audited and not directly comparable across apps due to differing definitions."
+    },
+    {
+      "id": "peak-midnight-hours",
+      "label": "Peak Usage Window & Emotional Context",
+      "value": "11 pm – 2 am",
+      "detail": "Busiest hours reported by an Indian AI astrology app—late at night when human astrologers' offices are closed and users ask private career and marriage questions.",
+      "source": "Yahoo News / Melooha research",
+      "isCompanyReported": true,
+      "caveat": "Reported by a single platform; formal mental health supply in India is ~0.75 psychiatrists per 1 lakh people."
+    },
+    {
+      "id": "ai-to-human-bridge",
+      "label": "AI-to-Human Consultation Bridge",
+      "value": "87% seek human next",
+      "detail": "87% of AI users aged 18–35 on iMeUsWe later sought a human astrologer; 89% of AI consultations came from ages 18–35 and ~60.3% of digital astrology users on the platform were women.",
+      "source": "iMeUsWe study via Yahoo News (Mar 2026)",
+      "isCompanyReported": true,
+      "caveat": "Single-platform company data; shows AI serves as an entry point that does not replace trusted human reassurance."
+    },
+    {
+      "id": "melooha-baseline",
+      "label": "Melooha Downloads & Revenue Baseline",
+      "value": "10 lakh+ Play / ₹51.2L FY25",
+      "detail": "Founded 2022 ($635K angel round Sept 2023); 10 lakh+ Google Play downloads (4.3 Play / 4.2 App Store). FY25 revenue rose from ₹2.4 lakh to ₹51.2 lakh; founder claimed ₹100 crore ARR in Oct 2026.",
+      "source": "Inc42, Zee Business & Founder LinkedIn",
+      "isCompanyReported": true,
+      "caveat": "The ₹100 crore ARR claim is unaudited (~195x FY25 revenue) and has no public financial filing verification."
+    },
+    {
+      "id": "instaastro-growth",
+      "label": "InstaAstro Human Marketplace Growth",
+      "value": "₹52 cr → ₹111 cr (+$12M)",
+      "detail": "Started 2021; doubled revenue from ₹52 crore to ₹111 crore in one year and raised $12 million.",
+      "source": "Entrepreneur India",
+      "isCompanyReported": true,
+      "caveat": "Human-led marketplace subject to expert availability constraints."
+    }
+  ],
+  "trustGaps": [
+    {
+      "id": "gap-pricing",
+      "dimension": "Pricing & Urgency Mechanics",
+      "marketGap": "Per-minute billing grows unpredictably during emotional calls (AstroTalk ranges reported ₹19–₹99/min or ₹16–₹181/min); Melooha's ₹9,499 Artha Sutram page showed a 15-minute offer timer that restarted on reload.",
+      "nakshatraFix": "Show full fixed price upfront with user-settable monthly spending caps and zero restarting countdown timers.",
+      "verificationMechanism": "API spending-cap guard before checkout + static transparent pricing & single-screen checkout review."
+    },
+    {
+      "id": "gap-consistency",
+      "dimension": "Answer Consistency & Citations",
+      "marketGap": "Melooha store reviewers report Vaani giving different or opposite answers to the same question; no reviewed rival links predictions back to a specific book, edition, and verse.",
+      "nakshatraFix": "Deterministic Swiss Ephemeris calculation separated from AI wording; saved chart & Q&A history checked against new replies; every sentence opens to its rule ID, book, and verse.",
+      "verificationMechanism": "Post-generation verifier rejects any unverified planet, sign, house, date, or verse not present in computed chart JSON + approved rules."
+    },
+    {
+      "id": "gap-legal-refunds",
+      "dimension": "Refunds, Terms & DPDP Privacy",
+      "marketGap": "Melooha terms referenced a different app ('The Pattern') and California office, conflicted with its 24-hr refund page, and its FAQ vs privacy policy contradicted on AI third-party sharing.",
+      "nakshatraFix": "One plain-language refund rule, unified DPDP-ready consent (May 2027 readiness), real cascading deletion of birth profiles/charts/readings, and no third-party data resale.",
+      "verificationMechanism": "PostgreSQL cascade deletion tests + pre-send PII stripping (AI writer never receives user name, birth date, or birthplace)."
+    },
+    {
+      "id": "gap-accuracy-claims",
+      "dimension": "Honest Epistemics vs 'Most Accurate' Hype",
+      "marketGap": "Platforms market 'World's Most Accurate Astrology Engine' on landing pages while burying 'entertainment only' clauses in terms.",
+      "nakshatraFix": "Split accuracy into 4 honest layers: only astronomy/positions can be proved accurate; interpretations carry 'according to this book' framing and show book disagreements openly.",
+      "verificationMechanism": "Three separate confidence labels (Calculation, Source, Agreement in words—never percentage probabilities)."
+    },
+    {
+      "id": "gap-safety-distress",
+      "dimension": "Late-Night Care & Fear-Based Upselling",
+      "marketGap": "Peak 11 pm–2 am anxiety window creates risk of fear-based upsells, negative replies nudging extra paid questions, and unverified remedy sales.",
+      "nakshatraFix": "Adults 18+ gate for marriage/paid features, zero paid remedies attached to difficult placements, permanent exclusion of death/disease/childlessness verses, and Tele-MANAS 14416 helpline signposting.",
+      "verificationMechanism": "Guardrails filter blocks health/death/financial-certainty claims and triggers immediate Tele-MANAS 14416 support banner on distress cues."
+    },
+    {
+      "id": "gap-human-diary",
+      "dimension": "Prediction Diary & Human Second Opinion",
+      "marketGap": "Melooha offers no live human escalation (despite 87% of 18–35 AI users seeking a human) and no reviewed platform tracks whether guidance held up over time.",
+      "nakshatraFix": "Built-in Prediction Diary ('did this timing play out?') plus optional verified human astrologer handoff who sees the computed chart and cited rules.",
+      "verificationMechanism": "Audit log binds every reading to exact engine_version, ruleset_version, and rule_match evidence keys."
+    }
+  ],
+  "kundliPresets": [
+    {
+      "id": "preset-pune-1991",
+      "label": "Worked Teaching Case (Pune, 1991)",
+      "subtitle": "Demonstrates classical rule matching, Neecha Bhanga cancellation, and BPHS vs Phaladeepika disagreement",
+      "isIllustrative": true,
+      "illustrativeNotice": "Worked fictional teaching case from Knowledge Base Vol 1 (pp. 64–69), computed with NASA/JPL positions (Lahiri 23.742°, Whole Sign houses, Mean Rahu). Static UI demo; rules await astrologer sign-off.",
+      "birthMeta": {
+        "dateLabel": "23 June 1991",
+        "timeLabel": "07:20 IST (01:50 UTC)",
+        "placeLabel": "Pune, India (18.5204° N, 73.8567° E)",
+        "ayanamsha": "Lahiri (23.742°)",
+        "houseSystem": "Whole Sign (Parashari)"
+      },
+      "lagna": "Gemini (Mithuna) 24°40′",
+      "chandraRashi": "Libra (Tula) 22.94°",
+      "nakshatra": "Vishakha Pada 1 (ruled by Guru)",
+      "activeDasha": "Mercury Mahadasha / Venus Antardasha (until 5 Mar 2029)",
+      "houses": [
+        { "house": 1, "rashi": "Gemini", "lord": "Mercury", "planets": ["Sun 7.39°", "Mercury 14.53° (Combust)", "Ketu 26.23°"], "significance": "Self, vitality & communication (Bhadra Yoga review flagged due to combustion)" },
+        { "house": 2, "rashi": "Cancer", "lord": "Moon", "planets": ["Jupiter 19.10° (Exalted)", "Venus 22.42°", "Mars 22.61° (Debilitated / Neecha Bhanga)"], "significance": "Wealth, speech, family; houses 7th & 10th lord Jupiter alongside 11th lord Mars" },
+        { "house": 3, "rashi": "Leo", "lord": "Sun", "planets": [], "significance": "Courage, siblings & initiative" },
+        { "house": 4, "rashi": "Virgo", "lord": "Mercury", "planets": [], "significance": "Home, formal learning & emotional foundation" },
+        { "house": 5, "rashi": "Libra", "lord": "Venus", "planets": ["Moon 22.94° (Vishakha 1)"], "significance": "Intelligence & children; forms Kesari Yoga in 4th from Jupiter" },
+        { "house": 6, "rashi": "Scorpio", "lord": "Mars", "planets": [], "significance": "Work routines, service & competition" },
+        { "house": 7, "rashi": "Sagittarius", "lord": "Jupiter", "planets": ["Rahu 26.23°"], "significance": "Marriage & partnership; lord Jupiter exalted in 2nd" },
+        { "house": 8, "rashi": "Capricorn", "lord": "Saturn", "planets": ["Saturn 12.05° (Own sign, Retrograde)"], "significance": "Longevity & endurance; Saturn aspects 10th & 2nd houses" },
+        { "house": 9, "rashi": "Aquarius", "lord": "Saturn", "planets": [], "significance": "Higher learning, ethics & fortune (links 9th lord Saturn with 10th lord Jupiter)" },
+        { "house": 10, "rashi": "Pisces", "lord": "Jupiter", "planets": [], "significance": "Career, status & livelihood; lord Jupiter exalted in 2nd" },
+        { "house": 11, "rashi": "Aries", "lord": "Mars", "planets": [], "significance": "Gains & networks; lord Mars joins 2nd house" },
+        { "house": 12, "rashi": "Taurus", "lord": "Venus", "planets": [], "significance": "Expenses & distant travel" }
+      ],
+      "reasoningChain": [
+        {
+          "step": 1,
+          "stage": "Graha",
+          "title": "Compute Graha Longitudes",
+          "technicalValue": "Jupiter 109.10° sidereal (132.84° tropical − 23.74° Lahiri)",
+          "plainExplanation": "Software calculates exact planetary positions first using ephemeris maths—AI never guesses degrees.",
+          "citation": "Brihat Jataka 1.13 (Exaltation Cancer 5°)",
+          "limitNote": "Calculation exact; planetary position is astronomical fact."
+        },
+        {
+          "step": 2,
+          "stage": "Nakshatra",
+          "title": "Locate Nakshatra & Pada",
+          "technicalValue": "Moon 202.94° → Vishakha Pada 1; Jupiter → Ashlesha Pada 1",
+          "plainExplanation": "Moon's exact longitude determines the starting Vimshottari Mahadasha and current Mercury–Venus period.",
+          "citation": "Phaladeepika 19.2 (Vimshottari 120-year cycle)",
+          "limitNote": "A 5-minute birth time shift slightly moves Dasha dates; 30 minutes can shift Lagna."
+        },
+        {
+          "step": 3,
+          "stage": "Bhava",
+          "title": "Map Bhavas & House Lords",
+          "technicalValue": "Gemini Lagna → Pisces is Bhava 10 (Career) & Sagittarius is Bhava 7 (Marriage); Jupiter rules both",
+          "plainExplanation": "Because Gemini rises, Jupiter governs both the 10th house of work and 7th house of marriage from exalted House 2.",
+          "citation": "Phaladeepika 1.10–15 (Bhava meanings)",
+          "limitNote": "Whole-sign houses used; changing house system alters placements."
+        },
+        {
+          "step": 4,
+          "stage": "Rule",
+          "title": "Evaluate Rules & Cancellations",
+          "technicalValue": "CAR-055 (9th/10th link), CAR-031 (D9 Sagittarius), MAR-014 (7th lord in 2nd); Kemadruma cancelled",
+          "plainExplanation": "Code matches approved conditions, cancels false alarms (Kemadruma cancelled by Kendras; Mars debilitation offset by Saturn), and deduplicates shared causes.",
+          "citation": "Laghu Parashari 2.16 / 2.22; Phaladeepika 6.5, 7.29",
+          "limitNote": "All 110 team rules remain 'To check' awaiting astrologer sign-off."
+        },
+        {
+          "step": 5,
+          "stage": "Verse",
+          "title": "Surface Book Disagreements",
+          "technicalValue": "MAR-014 (BPHS 24.74 VedicPupil vs Pathak edition) + Phaladeepika 10.6",
+          "plainExplanation": "Where two editions or books disagree (gains vs delay for 7th lord in 2nd), both classical views are kept transparent instead of hiding conflict.",
+          "citation": "BPHS 24.74 (two editions) & Phaladeepika 10.6",
+          "limitNote": "Evidence tier: Disputed / edition differs — never collapsed into one % score."
+        },
+        {
+          "step": 6,
+          "stage": "Plain Answer",
+          "title": "Synthesise Bounded Guidance",
+          "technicalValue": "Career: Consistent supportive · Marriage: Mixed · 0% hype claims",
+          "plainExplanation": "According to these texts, career leans toward teaching, policy, or finance with steady speaking roles, while marriage signals mix loyalty with patience on commitments.",
+          "citation": "Traceable to CAR-031, CAR-055, MAR-014, MAR-033",
+          "limitNote": "Traditional interpretation, not a scientific prediction or financial/medical advice."
+        }
+      ],
+      "sampleQuestions": [
+        {
+          "id": "qa-pune-career",
+          "question": "What kind of career direction do the classical texts suggest here?",
+          "shortAnswer": "According to these books, 10th lord Jupiter is exalted in House 2 and sits in its own Navamsha (Sagittarius), pointing toward teaching, advisory work, public policy, or finance, supported by an active 9th–10th lord link with Saturn (under review for 8th-house exception).",
+          "bookCitation": "Phaladeepika 5.6 (CAR-031) & Laghu Parashari 2.16 / 2.22 (CAR-055, CAR-058)",
+          "ruleIds": ["CAR-031", "CAR-055", "CAR-058"],
+          "confidenceLabel": "Classical consensus",
+          "limitNote": "Traditional interpretation only; Saturn's 8th-house dual lordship triggers an astrologer review flag."
+        },
+        {
+          "id": "qa-pune-marriage",
+          "question": "Why do the books give mixed signals on marriage?",
+          "shortAnswer": "7th lord Jupiter is strong in House 2 (suggesting a loyal partner per Phaladeepika 10.6), while BPHS 24.74 differs by edition—one notes gains through the partner, another notes delay and slow follow-through. Both views are shown rather than picking one.",
+          "bookCitation": "BPHS 24.74 (MAR-014) & Phaladeepika 10.6 (MAR-033)",
+          "ruleIds": ["MAR-014", "MAR-033"],
+          "confidenceLabel": "Texts disagree",
+          "limitNote": "Editions of BPHS disagree on House 2 outcomes; never treated as a guarantee."
+        }
+      ]
+    },
+    {
+      "id": "preset-cancer-exception",
+      "label": "7th-House Exception Case (Illustrative)",
+      "subtitle": "Shows how Phaladeepika 10.3 & 10.6 override fear-based malefic warnings in the 7th house",
+      "isIllustrative": true,
+      "illustrativeNotice": "Illustrative synthetic UI preset created to demonstrate how exception rules (MAR-031, MAR-034) prevent false-alarm warnings. Not a live birth calculation.",
+      "birthMeta": {
+        "dateLabel": "Illustrative Capricorn Lagna Preset",
+        "timeLabel": "Exact time assumed (Demo)",
+        "placeLabel": "Mumbai, India (Demo preset)",
+        "ayanamsha": "Lahiri",
+        "houseSystem": "Whole Sign"
+      },
+      "lagna": "Capricorn (Makara) — Illustrative",
+      "chandraRashi": "Taurus (Vrishabha) — Illustrative",
+      "nakshatra": "Rohini Pada 2 (ruled by Chandra)",
+      "activeDasha": "Jupiter Mahadasha / Saturn Antardasha (Illustrative)",
+      "houses": [
+        { "house": 1, "rashi": "Capricorn", "lord": "Saturn", "planets": [], "significance": "Self & discipline" },
+        { "house": 2, "rashi": "Aquarius", "lord": "Saturn", "planets": [], "significance": "Family & resources" },
+        { "house": 3, "rashi": "Pisces", "lord": "Jupiter", "planets": [], "significance": "Effort & communication" },
+        { "house": 4, "rashi": "Aries", "lord": "Mars", "planets": [], "significance": "Home & comfort" },
+        { "house": 5, "rashi": "Taurus", "lord": "Venus", "planets": ["Moon (Exalted)"], "significance": "Learning & emotional steadiness" },
+        { "house": 6, "rashi": "Gemini", "lord": "Mercury", "planets": [], "significance": "Daily work & service" },
+        { "house": 7, "rashi": "Cancer", "lord": "Moon", "planets": ["Saturn", "Mars"], "significance": "Key exception test: Saturn + Mars in Cancer (MAR-031)" },
+        { "house": 8, "rashi": "Leo", "lord": "Sun", "planets": [], "significance": "Change & endurance" },
+        { "house": 9, "rashi": "Virgo", "lord": "Mercury", "planets": ["Jupiter (aspecting)"], "significance": "Ethics & mentors" },
+        { "house": 10, "rashi": "Libra", "lord": "Venus", "planets": ["Venus (Own sign)"], "significance": "Career & public standing" },
+        { "house": 11, "rashi": "Scorpio", "lord": "Mars", "planets": [], "significance": "Income & peers" },
+        { "house": 12, "rashi": "Sagittarius", "lord": "Jupiter", "planets": [], "significance": "Rest & reflection" }
+      ],
+      "reasoningChain": [
+        {
+          "step": 1,
+          "stage": "Graha",
+          "title": "Identify Planets in Conflict Zone",
+          "technicalValue": "Saturn & Mars placed in Cancer (Sign 4); Venus in own sign Libra",
+          "plainExplanation": "Naive apps immediately fire a 'malefic in 7th' alarm when they see Mars or Saturn.",
+          "citation": "BPHS 18.11 (MAR-005) & 18.16 (MAR-007)",
+          "limitNote": "Illustrative preset; real charts must compute exact degrees first."
+        },
+        {
+          "step": 2,
+          "stage": "Nakshatra",
+          "title": "Check Moon Dignity & Anchor",
+          "technicalValue": "7th lord Moon exalted in Taurus (Rohini)",
+          "plainExplanation": "Because Cancer is ruled by the Moon, the 7th lord's strength is crucial before judging any strain.",
+          "citation": "Brihat Jataka 1.13",
+          "limitNote": "Moon exaltation at 3° Taurus."
+        },
+        {
+          "step": 3,
+          "stage": "Bhava",
+          "title": "Inspect 7th Bhava Sign",
+          "technicalValue": "Bhava 7 falls in Cancer (not a sign of Saturn or Mars)",
+          "plainExplanation": "Notice BPHS 18.11 requires the 7th lord in a sign of Saturn or Mars—whereas here Moon sits in Taurus.",
+          "citation": "Books Disagree Sheet #2 (BPHS 18.11 vs Phaladeepika 10.3)",
+          "limitNote": "Sign test must run before any warning is surfaced."
+        },
+        {
+          "step": 4,
+          "stage": "Rule",
+          "title": "Apply Explicit Exception Rule",
+          "technicalValue": "MAR-031 triggers: Saturn and Mars both in 7th in Cancer",
+          "plainExplanation": "Phaladeepika 10.3 explicitly overrides the generic malefic warning when Saturn and Mars occupy Cancer in the 7th.",
+          "citation": "Phaladeepika 10.3 (MAR-031)",
+          "limitNote": "Marked Careful / astrologer review due to cross-book tension."
+        },
+        {
+          "step": 5,
+          "stage": "Verse",
+          "title": "Display Both Classical Views",
+          "technicalValue": "Show MAR-031 ('virtuous partner') alongside MAR-005 condition check",
+          "plainExplanation": "Instead of selling a gemstone or Dosha remedy, the app explains the exact rule exception.",
+          "citation": "Phaladeepika 10.3 & 10.6 (MAR-031, MAR-034)",
+          "limitNote": "Zero remedies sold; Mangal Dosha excluded as popular practice without verified verse."
+        },
+        {
+          "step": 6,
+          "stage": "Plain Answer",
+          "title": "Calm, Non-Fearful Guidance",
+          "technicalValue": "Agreement: Texts disagree / Exception applies",
+          "plainExplanation": "While some general verses caution when Saturn and Mars sit in the 7th, Phaladeepika 10.3 makes a direct exception for Cancer and highlights a steady, principled partner.",
+          "citation": "MAR-031, MAR-005",
+          "limitNote": "Guidance only; astrologer sign-off pending."
+        }
+      ],
+      "sampleQuestions": [
+        {
+          "id": "qa-cancer-mars-saturn",
+          "question": "Does having Mars and Saturn in the 7th house mean marriage trouble?",
+          "shortAnswer": "Not automatically. Generic warnings (BPHS 18.16) are checked against exceptions first: in Cancer, Phaladeepika 10.3 explicitly describes the partner as virtuous and good, and BPHS 18.11's full condition also checks the 7th lord's sign.",
+          "bookCitation": "Phaladeepika 10.3 (MAR-031) & BPHS 18.11 (MAR-005)",
+          "ruleIds": ["MAR-031", "MAR-005", "MAR-034"],
+          "confidenceLabel": "Texts disagree",
+          "limitNote": "We never attach paid remedies to difficult placements; this preset is illustrative."
+        }
+      ]
+    },
+    {
+      "id": "preset-unknown-time",
+      "label": "Unknown Birth Time — Limited Mode (Illustrative)",
+      "subtitle": "Demonstrates the strict safety guard when exact birth time is missing: Lagna & Bhava rules stay OFF",
+      "isIllustrative": true,
+      "illustrativeNotice": "Illustrative preset showing Nakshatra's 'never guess Lagna' safety rule (KB Vol 1 pp. 52, 73). When birth time is unknown, only Chandra-rashi and date-level planet rules run.",
+      "birthMeta": {
+        "dateLabel": "15 August 1998 (Illustrative)",
+        "timeLabel": "Unknown (Lagna & D9 disabled)",
+        "placeLabel": "Jaipur, India (Demo preset)",
+        "ayanamsha": "Lahiri",
+        "houseSystem": "Disabled (Time Unknown)"
+      },
+      "lagna": "Unavailable (Birth time unknown — not guessed)",
+      "chandraRashi": "Taurus (Vrishabha) — Illustrative",
+      "nakshatra": "Krittika / Rohini boundary (flagged sensitive)",
+      "activeDasha": "Dasha dates marked approximate until birth time confirmed",
+      "houses": [
+        { "house": 1, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "House rules disabled without verified birth time (±5 min)" },
+        { "house": 2, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled to avoid inventing false house placements" },
+        { "house": 3, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" },
+        { "house": 4, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" },
+        { "house": 5, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" },
+        { "house": 6, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" },
+        { "house": 7, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "7th-house marriage rules withheld honestly when time is unknown" },
+        { "house": 8, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" },
+        { "house": 9, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" },
+        { "house": 10, "rashi": "Unknown", "lord": "Disabled", "planets": ["Mercury & Venus in 10th from Moon (Illustrative)"], "significance": "Only Moon-relative placements (Saravali 33.7–33.28) are evaluated" },
+        { "house": 11, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" },
+        { "house": 12, "rashi": "Unknown", "lord": "Disabled", "planets": [], "significance": "Disabled" }
+      ],
+      "reasoningChain": [
+        {
+          "step": 1,
+          "stage": "Graha",
+          "title": "Validate Time Precision",
+          "technicalValue": "time_accuracy_minutes = null → HTTP 200 with limited: true",
+          "plainExplanation": "Lagna moves ~1° every 4 minutes. Without birth time, house rulers are mathematically unknowable, so we refuse to guess.",
+          "citation": "API Contract & KB Vol 1 Decision Tree (p. 52)",
+          "limitNote": "Calculation label: Limited."
+        },
+        {
+          "step": 2,
+          "stage": "Nakshatra",
+          "title": "Check Moon Range Across Day",
+          "technicalValue": "Moon moves ~13°/day; boundary near Nakshatra edge flagged",
+          "plainExplanation": "We flag if the Moon crosses a sign or Nakshatra boundary on that date instead of picking noon blindly.",
+          "citation": "KB Vol 1 Edge Cases (p. 73)",
+          "limitNote": "Dasha timeline withheld or marked sensitive."
+        },
+        {
+          "step": 3,
+          "stage": "Bhava",
+          "title": "Switch Off Lagna & D9 Rules",
+          "technicalValue": "All Lagna, Bhavesha, and D9 Lagna rules deactivated",
+          "plainExplanation": "Only rules counted from the Moon sign (Chandra Rashi) remain eligible.",
+          "citation": "Saravali 33.7 ('counted from the Moon')",
+          "limitNote": "Prevents confident-sounding fabrication."
+        },
+        {
+          "step": 4,
+          "stage": "Rule",
+          "title": "Evaluate Chandra-Only Rules",
+          "technicalValue": "CAR-049: Mercury and Venus in 10th from Moon",
+          "plainExplanation": "Saravali Chapter 33 provides career patterns counted from the Moon sign without needing the Ascendant.",
+          "citation": "Saravali 33.23 (CAR-049)",
+          "limitNote": "Saravali rules remain 'Not checked' in second-source audit."
+        },
+        {
+          "step": 5,
+          "stage": "Verse",
+          "title": "Attach Exact Limits",
+          "technicalValue": "CAR-049 ('Learning, friends, wealth; a minister or local head')",
+          "plainExplanation": "Shows the exact classical verse while explaining why 7th-lord and 10th-lord Lagna rules are absent.",
+          "citation": "Saravali 33.23",
+          "limitNote": "Source tier: Team sheet (awaiting primary Sanskrit check)."
+        },
+        {
+          "step": 6,
+          "stage": "Plain Answer",
+          "title": "Deliver Honest Partial Reading",
+          "technicalValue": "Limited Mode: Moon-relative career cues only",
+          "plainExplanation": "Because your birth time is unknown, we cannot calculate your Ascendant or 7th house reliably. From your Moon sign alone, Saravali 33.23 highlights learning, supportive networks, and leadership.",
+          "citation": "CAR-049",
+          "limitNote": "If you find an approximate birth time, house and D9 rules unlock automatically."
+        }
+      ],
+      "sampleQuestions": [
+        {
+          "id": "qa-unknown-time",
+          "question": "Can you still tell me about my marriage or career without a birth time?",
+          "shortAnswer": "We can share limited cues counted from your Moon sign (such as Saravali 33.23 for career), but we turn off Ascendant, house-lord, and Navamsha marriage rules rather than guessing your Lagna.",
+          "bookCitation": "Saravali 33.7, 33.23 (CAR-049)",
+          "ruleIds": ["CAR-049"],
+          "confidenceLabel": "Single-text lead",
+          "limitNote": "Calculation status: Limited (missing birth time). No fabricated house placements."
+        }
+      ]
+    }
+  ],
+  "roadmapPhases": [
+    {
+      "id": "phase-1-astrologer-rules",
+      "phase": "Stage 1",
+      "window": "Days 1–20",
+      "title": "Astrologer Sign-Off & Edition Lock",
+      "summary": "Appoint a qualified Vedic astrologer to lock calculation defaults (Lahiri, Whole Sign, Mean/True Rahu) and audit the 110 marriage/career rules.",
+      "deliverables": [
+        "Settle BPHS edition standard and verify the 42 unchecked & 24 differing rules",
+        "Approve an initial low-harm rule set (Career & Education first) with Check = OK",
+        "Write 5 unit tests per approved rule (match, near-miss, cancellation, missing time, sign boundary)"
+      ],
+      "exitGate": "At least one life area has astrologer-approved rules (Check=OK) with 0 medical/death/fear claims."
+    },
+    {
+      "id": "phase-2-ephemeris-golden",
+      "phase": "Stage 2",
+      "window": "Days 21–45",
+      "title": "Deterministic Engine & Golden Chart Contract",
+      "summary": "Build the Python 3.13 + pyswisseph3 calculation engine behind swe.Context() and settle Swiss Ephemeris licensing before any public launch.",
+      "deliverables": [
+        "Implement pyswisseph3, timezonefinder, zoneinfo+tzdata, and D1/D9/D10/Vimshottari helpers",
+        "Run 100+ golden chart tests vs Jagannatha Hora & NASA/JPL (<1′ planets, <0.1° Lagna)",
+        "Decide AGPL compliance vs CHF 700 / 6-year Swiss Ephemeris professional licence"
+      ],
+      "exitGate": "100% golden chart contract pass across historical India/Nepal time-zone edge cases and sign boundaries."
+    },
+    {
+      "id": "phase-3-verifier-trust",
+      "phase": "Stage 3",
+      "window": "Days 46–70",
+      "title": "Cited AI Writer, Consistency Verifier & Trust Pack",
+      "summary": "Connect FastAPI + PostgreSQL/pgvector with a vendor-swappable LLM writer, post-generation claim verifier, and DPDP/refund compliance.",
+      "deliverables": [
+        "Benchmark 2 LLM providers on identical English & Hindi questions (target ~₹0.59/answer mix)",
+        "Deploy post-generation verifier checking planets, signs, dates, verses, and saved Q&A history",
+        "Ship upfront pricing + spending cap, single plain refund rule, DPDP consent/deletion, and Tele-MANAS 14416 signpost"
+      ],
+      "exitGate": "0% hallucinated facts or past-answer contradictions across 200 test charts."
+    },
+    {
+      "id": "phase-4-pilot-hybrid",
+      "phase": "Stage 4",
+      "window": "Days 71–90+",
+      "title": "Controlled Pilot, Prediction Diary & Human Escalation",
+      "summary": "Launch narrow pilot for ages 18–34 (career & marriage), validate sharing-led organic loops, and test optional human astrologer second opinions.",
+      "deliverables": [
+        "Launch Prediction Diary ('did it happen?') and shareable free friend/family chart links",
+        "Optional verified human astrologer handoff carrying computed chart and rule trace",
+        "Evaluate Hindi/regional voice pilot (Sarvam / Whisper) and WhatsApp utility vs marketing economics"
+      ],
+      "exitGate": "Validate unit economics (CAC target ₹870–₹1,500 via sharing) before scaling paid acquisition."
+    }
+  ],
+  "revenueScenarios": [
+    {
+      "id": "scenario-10k",
+      "label": "Small Pilot Scale (10k Paying Users)",
+      "isScenarioOnly": true,
+      "untestedModel": true,
+      "monthlyPayingUsers": 10000,
+      "assumedMonthlySpendInr": 350,
+      "annualGrossRevenueCr": 4.2,
+      "estimatedContributionMarginPct": 50,
+      "paybackWindowMonths": "5–9 months (assumes continuous monthly spend)",
+      "caveat": "Untested scenario model, NOT a forecast. 50% after direct costs (astrologer pay, AI, payment fees) still excludes marketing, salaries, and tax."
+    },
+    {
+      "id": "scenario-50k",
+      "label": "Mid Growth Scale (50k Paying Users)",
+      "isScenarioOnly": true,
+      "untestedModel": true,
+      "monthlyPayingUsers": 50000,
+      "assumedMonthlySpendInr": 350,
+      "annualGrossRevenueCr": 21.0,
+      "estimatedContributionMarginPct": 50,
+      "paybackWindowMonths": "5–9 months (assumes continuous monthly spend)",
+      "caveat": "Untested scenario model, NOT a forecast. Depends on closing the ₹3,720 paid-install CAC gap via sharing-led organic growth (target CAC ₹870–₹1,500)."
+    },
+    {
+      "id": "scenario-100k",
+      "label": "Long-Term Target (~1% of 2026 Market)",
+      "isScenarioOnly": true,
+      "untestedModel": true,
+      "monthlyPayingUsers": 100000,
+      "assumedMonthlySpendInr": 350,
+      "annualGrossRevenueCr": 42.0,
+      "estimatedContributionMarginPct": 50,
+      "paybackWindowMonths": "5–9 months (assumes continuous monthly spend)",
+      "caveat": "Untested scenario model, NOT a forecast. Assumes ₹350/month average spend (midpoint of ₹200–₹500 reported for new AstroTalk users) and 3% free-to-paid conversion."
+    }
+  ],
+  "unitEconomicsNotes": {
+    "sampleCostPerInstallInr": 112,
+    "assumedPaidConversionPct": 3,
+    "impliedPaidInstallCacInr": 3720,
+    "targetCacRangeInr": "₹870–₹1,500 (vs AstroTalk reported ₹575–₹870)",
+    "suggestedAiCostPerAnswerInr": 0.59,
+    "aiMixNote": "80% small model (Sarvam 105B / Claude Haiku 5.5) + 20% stronger model + small-model consistency check = ~₹0.59 per 6k-in/1k-out answer (<1% of an assumed ₹71/question pack).",
+    "growthThesis": "Paid installs alone at ₹3,720 CAC are unsustainable; test sharing-led growth (free kundlis, friend matching, family charts) in a small trial before heavy ad spend."
+  },
+  "credits": {
+    "meetingDate": "2026-12-28",
+    "organization": "Astro Research Team X MVJC (MVJCP)",
+    "momAttendees": [
+      "Meet Buddhadev",
+      "Zuned Bhatti",
+      "Hardi Majithiya",
+      "Sanket Shah",
+      "Chinmay Khatu",
+      "Krishnakant Rout",
+      "Darshan Waghela",
+      "Priaranjan Bera",
+      "Parth Raval"
+    ],
+    "keyRoles": [
+      { "name": "Chinmay Khatu", "contribution": "Classical Vedic texts survey (22+ books) & 110 marriage/career rules spreadsheet" },
+      { "name": "Priaranjan Bera", "contribution": "Technical library evaluation, pyswisseph3 verification & MVP architecture" },
+      { "name": "Meet Buddhadev", "contribution": "Competitive gap analysis (Melooha / Lal Kitab) & product positioning" },
+      { "name": "Parth Raval", "contribution": "Graha, Nakshatra & calculation explainability framework" },
+      { "name": "MVJCP Research Team", "contribution": "Market synthesis, Melooha audit & Knowledge Base Vol 1 (75 pp, 37 works)" }
+    ],
+    "decisionsFromMoM": [
+      "Build an astrology app directly addressing Melooha and AstroTalk trust gaps",
+      "Explain the reasoning behind every reading (Grahas, Nakshatras, calculations), not opaque answers",
+      "Start with a transparent web demo, identify loopholes, and enforce astrologer review checkpoints before live launch"
+    ]
+  },
+  "safetyAndGovernance": {
+    "epistemicDisclaimer": "Astrology has no scientifically proven predictive power (Carlson 1985; Narlikar et al. 2008). All interpretations are framed 'according to this book' and offered strictly as cultural guidance and reflection, not guaranteed fact.",
+    "ageAndDpdpCompliance": {
+      "adultGate": "Paid consultations, marriage/relationship readings, and billing features are restricted to adults aged 18+.",
+      "dpdpAct": "India's Digital Personal Data Protection (DPDP) Rules were notified in November 2025 with main compliance duties widely reported to apply from May 2027, including verifiable parental consent for under-18s, explicit purpose-bound consent for birth data, encryption, breach reporting, and true cascading deletion."
+    },
+    "helplineSignpost": {
+      "name": "Tele-MANAS (Government of India Mental Health Helpline)",
+      "number": "14416",
+      "tollFreeAlternate": "1800-891-4416",
+      "whenShown": "Displayed whenever distress, self-harm, or acute late-night anxiety (especially during 11 pm–2 am peak hours) is detected—never followed by a paid upsell."
+    },
+    "eightProjectRules": [
+      "Every rule has a book, edition and verse, or is marked 'popular practice'.",
+      "Every rule has its cancellations tested with it.",
+      "Books that disagree are both kept.",
+      "Agreement is shown in words, never as a percentage chance.",
+      "An AI model may word a result, but never decide one.",
+      "No text about death, disease, childlessness or guaranteed results reaches users.",
+      "No remedy or gemstone is sold as a fix for a result.",
+      "Only the calculation may be called accurate."
+    ]
+  }
+}

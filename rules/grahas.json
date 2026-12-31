@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "title": "The Nine Vedic Grahas (Navagraha)",
+    "attribution": "Astro Research Team X MVJC — grounded in Brihat Jataka, Phaladeepika, Surya Siddhanta, and Vedic Astrology Knowledge Base Vol 1 (29 Dec 2026)",
+    "epistemicFraming": "Graha astronomical positions are computable via Swiss Ephemeris; traditional significations come from named classical texts and are not proven science.",
+    "totalGrahas": 9,
+    "sources": [
+      "Brihat Jataka (Varahamihira, 6th century CE) — 1.13 (exaltations/debilitations), 2.3 (node names), 2.13 (drishti)",
+      "Phaladeepika (Mantreshvara) — 1.6 (exaltation), 2.4-2.5 (significations), 4.4 (combustion/retrograde), 5.1-5.8 (career types), 15.17 (house karakas), 19.2 (Vimshottari years)",
+      "Surya Siddhanta — 9.6-9.8, 10.1 (combustion limits)",
+      "Brihat Parashara Hora Shastra (BPHS) — 3.49-50, 26.4, 46.12-15"
+    ]
+  },
+  "grahas": [
+    {
+      "id": "surya",
+      "sanskritName": "Surya (सूर्य)",
+      "englishName": "Sun",
+      "symbol": "☉",
+      "nature": "Krura (Natural Malefic — mild/royal)",
+      "tattva": "Agni (Fire)",
+      "exaltedSign": "Aries (10°)",
+      "debilitatedSign": "Libra (10°)",
+      "ownSigns": ["Leo"],
+      "ruledNakshatras": ["Krittika", "Uttara Phalguni", "Uttara Ashadha"],
+      "drishti": "7th house from its placement (full aspect)",
+      "vimshottariYears": 6,
+      "combustionLimit": "Central body; causes combustion (Asta) in nearby planets",
+      "careerSignifications": [
+        "Government favour and public authority",
+        "Medicine and healing arts",
+        "Metal work and wool",
+        "Trees, forests and fruit trade",
+        "Earning through own effort when strong and exalted (Brihat Jataka 10.4)"
+      ],
+      "marriageSignifications": [
+        "Father and family standing (9th house karaka)",
+        "Soul vitality and ego dynamics in partnership",
+        "Affects 7th lord or Venus if too close (causes combustion)"
+      ],
+      "limitsCaveat": "Planets too close to the Sun become combust (Asta) and lose strength even in exalted or own signs (Phaladeepika 4.4). Always check angular distance from Surya.",
+      "sources": ["Brihat Jataka 1.13, 2.13, 10.4", "Phaladeepika 1.6, 5.2, 15.17, 19.2"]
+    },
+    {
+      "id": "chandra",
+      "sanskritName": "Chandra (चन्द्र)",
+      "englishName": "Moon",
+      "symbol": "☽",
+      "nature": "Saumya (Natural Benefic when bright/waxing; weak/malefic when dark)",
+      "tattva": "Jala (Water)",
+      "exaltedSign": "Taurus (3°)",
+      "debilitatedSign": "Scorpio (3°)",
+      "ownSigns": ["Cancer"],
+      "ruledNakshatras": ["Rohini", "Hasta", "Shravana"],
+      "drishti": "7th house from its placement (full aspect)",
+      "vimshottariYears": 10,
+      "combustionLimit": "12° from Sun (Surya Siddhanta 9.6-9.8, 10.1)",
+      "careerSignifications": [
+        "Water products and maritime trade",
+        "Farming, cattle and agriculture",
+        "Cloth trade and public-facing services",
+        "10th from Moon anchors Saravali career rules (Saravali 33.7-33.28)"
+      ],
+      "marriageSignifications": [
+        "Emotional receptivity and care (4th house karaka)",
+        "Moon sign anchors Gochara (transit) timing (Phaladeepika 26.1)",
+        "Moon in 7th with 7th lord in 12th and weak Venus lowers marital ease (BPHS 18.18)"
+      ],
+      "limitsCaveat": "Moves ~0.5° per hour: an uncertain birth time shifts the Moon's Nakshatra and alters the entire Vimshottari Dasha timeline. Alone without flanking planets can suggest Kemadruma Yoga unless cancelled by Kendra placements (Brihat Jataka 13.3).",
+      "sources": ["Brihat Jataka 1.13, 13.3", "Phaladeepika 5.3, 6.5, 26.1", "Saravali 33.7-28"]
+    },
+    {
+      "id": "mangala",
+      "sanskritName": "Mangala (मङ्गल)",
+      "englishName": "Mars",
+      "symbol": "♂",
+      "nature": "Krura (Natural Malefic)",
+      "tattva": "Agni (Fire)",
+      "exaltedSign": "Capricorn (28°)",
+      "debilitatedSign": "Cancer (28°)",
+      "ownSigns": ["Aries", "Scorpio"],
+      "ruledNakshatras": ["Mrigashira", "Chitra", "Dhanishta"],
+      "drishti": "4th, 7th, and 8th houses from its placement (special strong 4th and 8th aspects)",
+      "vimshottariYears": 7,
+      "combustionLimit": "17° from Sun (Surya Siddhanta 9.6-9.8, 10.1)",
+      "careerSignifications": [
+        "Metals, gold and engineering",
+        "Army, security, bold or risky enterprise (Saravali 33.8)",
+        "Cooking/fire crafts and land/property",
+        "Foreign trade in gold and pearls when with Venus in 10th from Moon (Saravali 33.19)"
+      ],
+      "marriageSignifications": [
+        "Passion, assertion and siblings (3rd and 6th house karaka)",
+        "Own-sign Mars in 7th is positive for the partner (Phaladeepika 10.6)",
+        "Saturn and Mars together in 7th in Cancer is an explicit exception (Phaladeepika 10.3)"
+      ],
+      "limitsCaveat": "Popular 'Mangal Dosha' house lists have no verified classical verse in Knowledge Base Vol 1 and must stay marked 'popular practice'. Never show fear-based Mars warnings without testing own-sign and Cancer exceptions first.",
+      "sources": ["Brihat Jataka 1.13, 2.13", "Phaladeepika 5.4, 8.9, 10.3, 10.6", "Saravali 33.8, 33.19"]
+    },
+    {
+      "id": "budha",
+      "sanskritName": "Budha (बुध)",
+      "englishName": "Mercury",
+      "symbol": "☿",
+      "nature": "Saumya (Natural Benefic when alone or with benefics; adopts malefic nature when joined by malefics)",
+      "tattva": "Prithvi (Earth)",
+      "exaltedSign": "Virgo (15°)",
+      "debilitatedSign": "Pisces (15°)",
+      "ownSigns": ["Gemini", "Virgo"],
+      "ruledNakshatras": ["Ashlesha", "Jyeshtha", "Revati"],
+      "drishti": "7th house from its placement (full aspect)",
+      "vimshottariYears": 17,
+      "combustionLimit": "14° direct, 12° retrograde from Sun (Surya Siddhanta 9.6-9.8, 10.1)",
+      "careerSignifications": [
+        "Writing, poetry, books and publishing",
+        "Mathematics, analysis and astrology",
+        "Teaching, skilled crafts and commerce (Phaladeepika 2.4, 5.5)",
+        "Administrative/ministerial role when with Venus in 10th from Moon (Saravali 33.23)"
+      ],
+      "marriageSignifications": [
+        "Communication, adaptability and intellect",
+        "7th lord or Venus in dual signs (Gemini/Virgo) requires careful holistic chart weighing (Phaladeepika 10.5)"
+      ],
+      "limitsCaveat": "Frequently travels near the Sun and becomes combust (14° direct / 12° retrograde). Also note an online text error in BPHS 46.15 listing Mercury as 19 years; Vimshottari is 17 years so all nine periods total 120 (Phaladeepika 19.2).",
+      "sources": ["Brihat Jataka 1.13", "Phaladeepika 2.4, 4.4, 5.5, 19.2", "Surya Siddhanta 9.6-9.8", "Saravali 33.8, 33.23"]
+    },
+    {
+      "id": "guru",
+      "sanskritName": "Guru / Brihaspati (गुरु)",
+      "englishName": "Jupiter",
+      "symbol": "♃",
+      "nature": "Saumya (First-rank Natural Benefic)",
+      "tattva": "Akasha (Ether / Space)",
+      "exaltedSign": "Cancer (5°)",
+      "debilitatedSign": "Capricorn (5°)",
+      "ownSigns": ["Sagittarius", "Pisces"],
+      "ruledNakshatras": ["Punarvasu", "Vishakha", "Purva Bhadrapada"],
+      "drishti": "5th, 7th, and 9th houses from its placement (special strong 5th and 9th aspects)",
+      "vimshottariYears": 16,
+      "combustionLimit": "11° from Sun (Surya Siddhanta 9.6-9.8, 10.1)",
+      "careerSignifications": [
+        "Teaching, sacred texts and advisory roles to leaders",
+        "Public policy, ethics and law",
+        "Lending, finance and wealth accumulation (Phaladeepika 2.5, 5.6)",
+        "Steady position and helping others when with Saturn in 10th from Moon (Saravali 33.26)"
+      ],
+      "marriageSignifications": [
+        "Aspect or association with strong 7th lord indicates steady character and vows (Sarvartha Chintamani 6.43)",
+        "Jupiter transit in trine to 7th lord's sign or Navamsha is a classical marriage timing cue (Phaladeepika 10.14)",
+        "Karaka for 2nd, 5th, 9th, 10th and 11th houses (Phaladeepika 15.17)"
+      ],
+      "limitsCaveat": "Gajakesari / Kesari Yoga conditions differ across texts: Phaladeepika 6.14 requires only Moon in a Kendra from Jupiter, whereas BPHS 36.3 requires benefic support and non-combust strength. Keep both definitions visible.",
+      "sources": ["Brihat Jataka 1.13, 2.13", "Phaladeepika 2.5, 5.6, 6.14, 10.14, 15.17", "BPHS 36.3", "Sarvartha Chintamani 6.43"]
+    },
+    {
+      "id": "shukra",
+      "sanskritName": "Shukra (शुक्र)",
+      "englishName": "Venus",
+      "symbol": "♀",
+      "nature": "Saumya (Natural Benefic)",
+      "tattva": "Jala (Water)",
+      "exaltedSign": "Pisces (27°)",
+      "debilitatedSign": "Virgo (27°)",
+      "ownSigns": ["Taurus", "Libra"],
+      "ruledNakshatras": ["Bharani", "Purva Phalguni", "Purva Ashadha"],
+      "drishti": "7th house from its placement (full aspect)",
+      "vimshottariYears": 20,
+      "combustionLimit": "10° direct, 8° retrograde from Sun (Surya Siddhanta 9.6-9.8, 10.1)",
+      "careerSignifications": [
+        "Music, dance and performing arts",
+        "Silver, ornaments, perfume and cloth trade",
+        "Milk/hospitality, painting and ministry/diplomacy (Phaladeepika 5.7)",
+        "Foreign trade in luxury goods with Mars (Saravali 33.19)"
+      ],
+      "marriageSignifications": [
+        "Primary natural Karaka (significator) for marriage and partner (Phaladeepika 15.17)",
+        "Exalted/strong Venus in good divisions supports a harmonious partner (Sarvartha Chintamani 6.42)",
+        "Venus transit over trines of ascendant lord's sign or Navamsha marks marriage timing (Phaladeepika 10.12)"
+      ],
+      "limitsCaveat": "Combust within 10° (8° retrograde). Classical verses referring to 'wife significator' are read neutrally as partner/Venus; avoid deterministic relationship claims from Venus alone.",
+      "sources": ["Brihat Jataka 1.13", "Phaladeepika 5.7, 10.12, 15.17", "Sarvartha Chintamani 6.42", "Saravali 33.19, 33.28"]
+    },
+    {
+      "id": "shani",
+      "sanskritName": "Shani (शनि)",
+      "englishName": "Saturn",
+      "symbol": "♄",
+      "nature": "Krura (Natural Malefic)",
+      "tattva": "Vayu (Air)",
+      "exaltedSign": "Libra (20°)",
+      "debilitatedSign": "Aries (20°)",
+      "ownSigns": ["Capricorn", "Aquarius"],
+      "ruledNakshatras": ["Pushya", "Anuradha", "Uttara Bhadrapada"],
+      "drishti": "3rd, 7th, and 10th houses from its placement (special strong 3rd and 10th aspects)",
+      "vimshottariYears": 19,
+      "combustionLimit": "15° from Sun (Surya Siddhanta 9.6-9.8, 10.1)",
+      "careerSignifications": [
+        "Hard physical work, service and operations",
+        "Carrying goods/logistics, crafts and wood (Phaladeepika 5.8)",
+        "Steady position and helping others when joined with Jupiter (Saravali 33.26)",
+        "Karaka for 8th, 10th and 12th houses (Phaladeepika 15.17)"
+      ],
+      "marriageSignifications": [
+        "Tests endurance and timing; own-sign Saturn in 7th avoids partner-harm rules (Phaladeepika 10.6)",
+        "Saturn and Mars in 7th in Cancer gives a virtuous partner exception (Phaladeepika 10.3)",
+        "Moon and Saturn in 7th has mixed/remarriage cues split by edition (Phaladeepika 10.8)"
+      ],
+      "limitsCaveat": "Popular 'Sade Sati' (Saturn transiting 12th, 1st, 2nd from birth Moon) maps to Phaladeepika 26.22-23 difficulty, though the name itself does not appear in those verses. Never frame Saturn placements as inescapable hardship or sell remedies.",
+      "sources": ["Brihat Jataka 1.13, 2.13", "Phaladeepika 5.8, 10.3, 10.6, 10.8, 15.17, 26.22-23", "Saravali 33.26"]
+    },
+    {
+      "id": "rahu",
+      "sanskritName": "Rahu (राहु)",
+      "englishName": "North Lunar Node",
+      "symbol": "☊",
+      "nature": "Chhaya Graha (Shadow Planet / Mathematical Lunar Node) — treated as Malefic",
+      "tattva": "Vayu (Air — traditional attribution; not a physical planet)",
+      "exaltedSign": "Not assigned in Brihat Jataka 1.13 (later traditions differ; requires explicit tradition setting)",
+      "debilitatedSign": "Not assigned in Brihat Jataka 1.13 (later traditions differ; requires explicit tradition setting)",
+      "ownSigns": ["No universal classical sign lordship in Brihat Jataka (later schools assign Aquarius)"],
+      "ruledNakshatras": ["Ardra", "Swati", "Shatabhisha"],
+      "drishti": "7th house (some later traditions add 5th and 9th; Brihat Jataka 2.13 covers the 7 physical planets)",
+      "vimshottariYears": 18,
+      "combustionLimit": "Not applicable (mathematical intersection point, not a physical body)",
+      "careerSignifications": [
+        "With Sun, Mars and Saturn in 11th can indicate breaks in work (BPHS 21.11)",
+        "Often associated with unconventional, foreign or technology-adjacent domains in later traditions",
+        "18-year Vimshottari Mahadasha period (Phaladeepika 19.2)"
+      ],
+      "marriageSignifications": [
+        "Evaluated alongside the 7th house, 7th lord and Venus rather than in isolation",
+        "Requires checking benefic support before flagging difficulty"
+      ],
+      "limitsCaveat": "Rahu is a mathematical crossing point of the Moon's and Sun's paths (also called Tamas, Agu, Asura in Brihat Jataka 2.3), not a physical body. Mean vs True node settings change exact degrees; Brihat Jataka 1.13 omits nodal exaltations; Kaal Sarp Dosha has no verified classical verse in KB Vol 1.",
+      "sources": ["Brihat Jataka 1.13, 2.3", "BPHS 21.11", "Phaladeepika 19.2", "Knowledge Base Vol 1"]
+    },
+    {
+      "id": "ketu",
+      "sanskritName": "Ketu (केतु)",
+      "englishName": "South Lunar Node",
+      "symbol": "☋",
+      "nature": "Chhaya Graha (Shadow Planet / Mathematical Lunar Node) — treated as Malefic",
+      "tattva": "Agni (Fire — traditional attribution; not a physical planet)",
+      "exaltedSign": "Not assigned in Brihat Jataka 1.13 (later traditions differ; requires explicit tradition setting)",
+      "debilitatedSign": "Not assigned in Brihat Jataka 1.13 (later traditions differ; requires explicit tradition setting)",
+      "ownSigns": ["No universal classical sign lordship in Brihat Jataka (later schools assign Scorpio)"],
+      "ruledNakshatras": ["Ashwini", "Magha", "Mula"],
+      "drishti": "7th house (some later traditions add 5th and 9th; Brihat Jataka 2.13 covers the 7 physical planets)",
+      "vimshottariYears": 7,
+      "combustionLimit": "Not applicable (mathematical point always 180° opposite Rahu)",
+      "careerSignifications": [
+        "Research, specialised solitary focus and contemplative/spiritual study",
+        "7-year Vimshottari Mahadasha period (Phaladeepika 19.2)",
+        "Position is always Rahu + 180°"
+      ],
+      "marriageSignifications": [
+        "Introspection or detachment themes when linked to the 7th house",
+        "Must be weighed with 7th lord and Venus dignity before drawing conclusions"
+      ],
+      "limitsCaveat": "Like Rahu, Ketu (called Shikhin in Brihat Jataka 2.3) is a mathematical lunar node, not a physical planet. Brihat Jataka 1.13 gives no nodal exaltations, and Kaal Sarp Dosha has no verified classical anchor in KB Vol 1.",
+      "sources": ["Brihat Jataka 1.13, 2.3", "Phaladeepika 19.2", "Knowledge Base Vol 1"]
+    }
+  ]
+}
